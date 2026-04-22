@@ -1,0 +1,14 @@
+2026-04-22 15:59:48,425 [INFO] Job started
+2026-04-22 15:59:48,480 [INFO] Config loaded and validated â€” version=v1, seed=42, window=5
+2026-04-22 15:59:50,060 [INFO] Rows loaded: 10000
+2026-04-22 15:59:51,409 [INFO] Rolling mean computed with window=5; first 4 rows excluded from signal
+2026-04-22 15:59:53,770 [INFO] Signal generated: 1 if close > rolling_mean, else 0
+2026-04-22 15:59:53,772 [INFO] Metrics â€” rows_processed=10000, signal_rate=0.4991, latency_ms=5346
+2026-04-22 15:59:53,772 [INFO] Job completed successfully
+2026-04-22 18:37:20,786 [INFO] Job started
+2026-04-22 18:37:20,893 [INFO] Config loaded and validated — version=v1, seed=42, window=5
+2026-04-22 18:37:22,468 [INFO] Rows loaded: 10000
+2026-04-22 18:37:22,981 [INFO] Rolling mean computed with window=5; first 4 rows excluded from signal
+2026-04-22 18:37:23,660 [INFO] Signal generated: 1 if close > rolling_mean, else 0
+2026-04-22 18:37:23,703 [INFO] Metrics — rows_processed=10000, signal_rate=0.4991, latency_ms=2904
+2026-04-22 18:37:23,703 [INFO] Job completed successfully
